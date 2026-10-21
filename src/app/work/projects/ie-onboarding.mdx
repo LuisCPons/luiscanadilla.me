@@ -1,20 +1,32 @@
 ---
-title: "Onboarding SPA generated end-to-end by Microsoft Copilot Cowork"
+title: "AI-Assisted Change Management: Deploying a Zero-Runtime Onboarding Tool"
 publishedAt: "2026-05-01"
-category: "AI WORKFLOW"
+category: "AI ADOPTION · CHANGE MANAGEMENT"
 images:
   - "/images/projects/project-01/onboarding-cover.png"
-summary: "Interactive onboarding experience powered by Copilot that reduces CRM training overhead for new employees into an addictive, self-paced gamified journey."
+summary: "How I used generative AI at build time — not runtime — to synthesise complex Dynamics 365 documentation into a gamified onboarding SPA, reducing senior-staff training overhead by ~1 hour/day per new hire. A case study in responsible AI deployment: no runtime AI, no data exposure, no server cost, no hallucination risk."
 tags:
-  - "Copilot Cowork"
-  - "HTML/CSS/JS"
+  - "AI Adoption"
+  - "Change Management"
   - "Prompt Engineering"
-metric: "~1 hour/day saved in new hire training"
+  - "Copilot Cowork"
+  - "GDPR-compliant design"
+metric: "~1 hour/day saved in new hire training · 4-week adoption baseline"
 team:
   - name: "Luis Cañadilla"
-    role: "Power Platform & Microsoft Copilot Specialist"
+    role: "AI Adoption & Governance Specialist"
     avatar: "/images/avatar.jpg"
     linkedIn: "https://linkedin.com/in/luiscp1992"
+---
+
+## Governance Context
+
+The most consequential decision in this project was not technical — it was the choice to use AI *only* at build time, not at runtime.
+
+The onboarding tool handles institutional process knowledge and references student-facing workflows governed by GDPR and Spanish data protection law (LOPDGDD). Deploying a runtime AI that queries live data or generates responses on the fly would have introduced hallucination risk, data exposure vectors, and ongoing infrastructure cost — none of which were acceptable for a tool being handed to new employees in their first week.
+
+Instead, I used generative AI to do the synthesis work once, under controlled conditions, and deployed the result as a static SPA with zero server dependency. The AI earned its place in the build pipeline; it was deliberately excluded from the production runtime.
+
 ---
 
 ## 1. The Build Architecture (Zero Runtime AI)
