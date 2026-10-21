@@ -23,9 +23,11 @@ export const translations = {
       title: "Introduction",
       description: (
         <>
-          Operations & Data Specialist at IE University, where I lead internal AI adoption as the department's AI Champion. I've shipped a Copilot Studio agent to production, built Power Automate flows for SLA monitoring and KPI digests, and enabled ~40 advisors on Microsoft Copilot and ChatGPT patterns. Completed a Master in AI & Innovation (Founderz, 2026) and currently finishing IE Executive Education's Generative AI programme (full scholarship).
+          AI Adoption &amp; Governance Specialist at Norgine, working at the intersection of responsible AI policy, enterprise M365 Copilot deployment, and organisational change management in a regulated pharma environment.
           <br /><br />
-          <strong>Engagement Model:</strong> I work in tight feedback loops — discover real user pain in week 1, ship a working prototype by week 2, measure adoption by week 4. I avoid building tools nobody asked for.
+          Before Norgine, I was Operations &amp; Data Specialist at IE University, where I served as the department's internal AI Champion: shipped a Copilot Studio agent to production, built Power Automate flows for SLA monitoring and KPI digests, and enabled ~40 advisors on Microsoft Copilot and ChatGPT. Completed a Master in AI &amp; Innovation (Founderz, 2026) and IE Executive Education's Generative AI programme (full scholarship).
+          <br /><br />
+          <strong>Working philosophy:</strong> Discover real user pain first. Prototype fast. Measure adoption, not just deployment. Every AI system I've shipped has a human-approval gate before any consequential external action — not as an afterthought, but as the primary design constraint.
         </>
       ),
     },
@@ -33,18 +35,34 @@ export const translations = {
       title: "Work Experience",
       experiences: [
         {
+          company: "Norgine",
+          timeframe: "Nov 2026 – Present",
+          role: "AI Adoption & Governance Specialist",
+          achievements: [
+            <>
+              <strong>AI Governance:</strong> Designing and implementing AI governance frameworks for enterprise-wide AI adoption in a regulated pharmaceutical environment, ensuring alignment with the EU AI Act and internal risk management policies.
+            </>,
+            <>
+              <strong>Adoption Strategy:</strong> Leading change management and enablement programmes for Microsoft 365 Copilot and AI tools across business units, from stakeholder alignment to hands-on training and adoption measurement.
+            </>,
+            <>
+              <strong>Responsible AI:</strong> Operationalising responsible AI principles — human-in-the-loop design, risk classification, and auditability — into practical deployment workflows that balance innovation with compliance in a pharma context.
+            </>,
+          ],
+        },
+        {
           company: "IE University",
-          timeframe: "2023 - Present",
+          timeframe: "2023 – 2026",
           role: "Operations & Data Specialist — Student Services",
           achievements: [
             <>
-              <strong>Process Optimization:</strong> Owned a Microsoft Dynamics 365 case pipeline of 800+ annual requests. Built Power Automate cloud flows for SLA-threshold alerts, KPI digests, and recurring tasks, reducing manual follow-up and achieving a ~20% reduction in SLA breach rate.
+              <strong>AI Adoption:</strong> Internal AI Champion for the department. Defined and rolled out Microsoft Copilot and ChatGPT adoption patterns — templates, summarisation workflows, data QA routines — and delivered hands-on enablement sessions to ~40 advisors.
             </>,
             <>
-              <strong>Data & Reporting:</strong> Developed Power BI dashboards (DAX, Power Query) viewed weekly by the leadership team to track operational KPIs, response times, and service quality. Standardized internal documentation and executed data quality checks.
+              <strong>Process Automation:</strong> Owned a Microsoft Dynamics 365 case pipeline of 800+ annual requests. Built Power Automate cloud flows for SLA-threshold alerts, KPI digests, and recurring tasks, achieving a ~20% reduction in SLA breach rate.
             </>,
             <>
-              <strong>AI Adoption:</strong> Acted as Internal AI Champion. Defined and rolled out Microsoft Copilot and ChatGPT adoption patterns (templates, summaries, data QA) and delivered hands-on enablement sessions to ~40 advisors.
+              <strong>Data &amp; Reporting:</strong> Developed Power BI dashboards (DAX, Power Query) viewed weekly by the leadership team to track operational KPIs, response times, and service quality.
             </>,
           ],
         },
@@ -55,11 +73,11 @@ export const translations = {
       institutions: [
         {
           name: "IE University Executive Education",
-          description: <>Generative AI: Unlocking Enterprise Value.<br/>In progress 2026 — Full Scholarship Awarded.</>,
+          description: <>Generative AI: Unlocking Enterprise Value.<br/>Completed 2026 — Full Scholarship Awarded.</>,
         },
         {
           name: "Founderz",
-          description: <>Master in AI & Innovation (online, 2026).</>,
+          description: <>Master in AI &amp; Innovation (online, 2026).</>,
         },
         {
           name: "Universidad Complutense de Madrid & Universidad de Alcalá",
@@ -83,15 +101,16 @@ export const translations = {
           items: [
             <>Generative AI Fundamentals — Universidad de los Andes</>,
             <>IE Staff Self-Leadership Program (Feb–Mar 2026)</>,
+            <>Generative AI: Unlocking Enterprise Value — IE University Executive Education (Full Scholarship)</>,
+            <>Master in AI &amp; Innovation — Founderz (2026)</>,
           ],
         },
         {
-          title: "CURRENTLY PURSUING (2026)",
+          title: "IN PROGRESS",
           items: [
             <>Microsoft Applied Skills — AB-900 (Configure administration for Microsoft 365 Copilot and Copilot agents)</>,
             <>Microsoft Certified — AB-620: AI Agent Builder Associate</>,
             <>Microsoft Certified — AB-410: Intelligent Applications Builder Associate</>,
-            <>Generative AI: Unlocking Enterprise Value<br/>IE University Executive Education — Full Scholarship Awarded</>,
           ],
         },
       ],
@@ -102,9 +121,11 @@ export const translations = {
       title: "Introducción",
       description: (
         <>
-          Especialista en Operaciones y Datos en IE University, donde lidero la adopción interna de IA como AI Champion del departamento. He desplegado un agente de Copilot Studio en producción, construido flujos de Power Automate para alertas de SLA y digests de KPIs, y capacitado a ~40 asesores en patrones de Microsoft Copilot y ChatGPT. Máster en IA e Innovación completado (Founderz, 2026) y actualmente finalizando el programa de IA Generativa de IE Executive Education (beca completa).
+          Especialista en Adopción y Gobernanza de IA en Norgine, trabajando en la intersección de política de IA responsable, despliegue empresarial de M365 Copilot y gestión del cambio organizacional en un entorno farmacéutico regulado.
           <br /><br />
-          <strong>Modelo de trabajo:</strong> Trabajo en ciclos de feedback cortos — descubro el problema real del usuario en la semana 1, entrego un prototipo funcional en la semana 2, mido la adopción en la semana 4. Evito construir herramientas que nadie pidió.
+          Antes de Norgine, fui Especialista en Operaciones y Datos en IE University, donde ejercí como AI Champion interno del departamento: desplegué un agente de Copilot Studio en producción, construí flujos de Power Automate para alertas de SLA y digests de KPIs, y capacité a ~40 asesores en Microsoft Copilot y ChatGPT. Máster en IA e Innovación completado (Founderz, 2026) y programa de IA Generativa de IE Executive Education finalizado (beca completa).
+          <br /><br />
+          <strong>Filosofía de trabajo:</strong> Descubrir primero el problema real del usuario. Prototipar rápido. Medir la adopción, no solo el despliegue. Todos los sistemas de IA que he puesto en producción tienen una puerta de aprobación humana antes de cualquier acción externa con consecuencias — no como reflexión final, sino como restricción de diseño principal.
         </>
       ),
     },
@@ -112,18 +133,34 @@ export const translations = {
       title: "Experiencia Profesional",
       experiences: [
         {
+          company: "Norgine",
+          timeframe: "Nov 2026 – Presente",
+          role: "Especialista en Adopción y Gobernanza de IA",
+          achievements: [
+            <>
+              <strong>Gobernanza de IA:</strong> Diseño e implementación de marcos de gobernanza de IA para la adopción a escala empresarial en un entorno farmacéutico regulado, garantizando la alineación con el Reglamento de IA de la UE y las políticas internas de gestión de riesgos.
+            </>,
+            <>
+              <strong>Estrategia de adopción:</strong> Liderazgo de programas de gestión del cambio y capacitación para Microsoft 365 Copilot y herramientas de IA en distintas unidades de negocio, desde la alineación de stakeholders hasta la formación práctica y la medición de la adopción.
+            </>,
+            <>
+              <strong>IA responsable:</strong> Operacionalización de principios de IA responsable — diseño con supervisión humana, clasificación de riesgos y auditabilidad — en flujos de despliegue prácticos que equilibran innovación y cumplimiento normativo en contexto farmacéutico.
+            </>,
+          ],
+        },
+        {
           company: "IE University",
-          timeframe: "2023 - Presente",
+          timeframe: "2023 – 2026",
           role: "Especialista en Operaciones y Datos — Servicios al Estudiante",
           achievements: [
             <>
-              <strong>Optimización de procesos:</strong> Gestión de un pipeline de casos en Microsoft Dynamics 365 de más de 800 solicitudes anuales. Diseño de flujos de Power Automate para alertas de umbral de SLA, digests de KPIs y tareas recurrentes, reduciendo el seguimiento manual y logrando una reducción de ~20% en la tasa de incumplimiento de SLA.
+              <strong>Adopción de IA:</strong> AI Champion interno del departamento. Definición y despliegue de patrones de adopción de Microsoft Copilot y ChatGPT — plantillas, flujos de resumen, rutinas de QA de datos — y sesiones de capacitación práctica a ~40 asesores.
             </>,
             <>
-              <strong>Datos y Reporting:</strong> Desarrollo de dashboards de Power BI (DAX, Power Query) consultados semanalmente por el equipo directivo para el seguimiento de KPIs operativos, tiempos de respuesta y calidad del servicio. Estandarización de documentación interna y ejecución de controles de calidad de datos.
+              <strong>Automatización de procesos:</strong> Gestión de un pipeline de casos en Microsoft Dynamics 365 de más de 800 solicitudes anuales. Flujos de Power Automate para alertas de SLA, digests de KPIs y tareas recurrentes, con una reducción de ~20% en la tasa de incumplimiento de SLA.
             </>,
             <>
-              <strong>Adopción de IA:</strong> Rol de AI Champion interno. Definición y despliegue de patrones de adopción de Microsoft Copilot y ChatGPT (plantillas, resúmenes, QA de datos) y sesiones de capacitación práctica a ~40 asesores.
+              <strong>Datos y Reporting:</strong> Dashboards de Power BI (DAX, Power Query) consultados semanalmente por el equipo directivo para el seguimiento de KPIs operativos, tiempos de respuesta y calidad del servicio.
             </>,
           ],
         },
@@ -134,7 +171,7 @@ export const translations = {
       institutions: [
         {
           name: "IE University Executive Education",
-          description: <>Generative AI: Unlocking Enterprise Value.<br/>En curso 2026 — Beca Completa.</>,
+          description: <>Generative AI: Unlocking Enterprise Value.<br/>Completado 2026 — Beca Completa.</>,
         },
         {
           name: "Founderz",
@@ -162,15 +199,16 @@ export const translations = {
           items: [
             <>Fundamentos de IA Generativa — Universidad de los Andes</>,
             <>IE Staff Self-Leadership Program (feb–mar 2026)</>,
+            <>Generative AI: Unlocking Enterprise Value — IE University Executive Education (Beca Completa)</>,
+            <>Máster en IA e Innovación — Founderz (2026)</>,
           ],
         },
         {
-          title: "EN CURSO (2026)",
+          title: "EN CURSO",
           items: [
             <>Microsoft Applied Skills — AB-900 (Configuración de administración para Microsoft 365 Copilot y agentes Copilot)</>,
             <>Microsoft Certified — AB-620: AI Agent Builder Associate</>,
             <>Microsoft Certified — AB-410: Intelligent Applications Builder Associate</>,
-            <>Generative AI: Unlocking Enterprise Value<br/>IE University Executive Education — Beca Completa</>,
           ],
         },
       ],

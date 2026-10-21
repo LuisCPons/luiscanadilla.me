@@ -24,13 +24,13 @@ import type { Metadata } from "next";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Luis Cañadilla — Power Platform & Microsoft Copilot Specialist",
+    title: "Luis Cañadilla — AI Adoption & Governance Specialist",
     description:
-      "AI solutions implemented — architecture diagrams, business impact metrics, and technical deep dives.",
+      "AI adoption strategies, governance frameworks, and responsible AI case studies from production deployments in pharma and higher education.",
     openGraph: {
-      title: "Luis Cañadilla — Power Platform & Microsoft Copilot Specialist",
+      title: "Luis Cañadilla — AI Adoption & Governance Specialist",
       description:
-        "AI solutions implemented — architecture diagrams, business impact metrics, and technical deep dives.",
+        "AI adoption strategies, governance frameworks, and responsible AI case studies from production deployments in pharma and higher education.",
       url: "https://luiscanadilla.me",
       type: "website",
       images: [

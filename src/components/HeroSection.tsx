@@ -12,24 +12,24 @@ import { useLang } from "./LangContext";
 
 const content = {
   en: {
-    headline: <>Power Platform & Microsoft Copilot specialist</>,
+    headline: <>AI Adoption &amp; Governance Specialist · Pharma &amp; Higher Ed</>,
     subline: (
       <>
-        I design and ship Copilot Studio agents and Power Platform automations in production. Currently leading Copilot adoption at IE University.
+        I design and deploy AI adoption strategies and governance frameworks for organisations navigating enterprise-scale AI. Currently at Norgine as AI Adoption &amp; Governance Specialist, working at the intersection of responsible AI policy, M365 Copilot deployment, and change management in a regulated industry.
         <br /><br />
-        <strong>Open to Microsoft Copilot / Power Platform consultant roles — Madrid, EU remote, or hybrid.</strong>
+        The case studies below were built in production at IE University — they show how I think about AI design before I write a single line of automation: risk first, human-in-the-loop always, measurable outcome or don't ship.
         <br /><br />
-        <a href="https://linkedin.com/in/luiscp1992" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.6rem 1.4rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.12)', border: '1px solid rgba(56, 189, 248, 0.3)', color: '#38bdf8', fontWeight: 600, fontSize: '0.95rem', textDecoration: 'none', transition: 'all 0.2s ease' }}>Let's connect on LinkedIn →</a>
+        <a href="https://linkedin.com/in/luiscp1992" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.6rem 1.4rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.12)', border: '1px solid rgba(56, 189, 248, 0.3)', color: '#38bdf8', fontWeight: 600, fontSize: '0.95rem', textDecoration: 'none', transition: 'all 0.2s ease' }}>Connect on LinkedIn →</a>
       </>
     ),
   },
   es: {
-    headline: <>Especialista en Power Platform y Microsoft Copilot</>,
+    headline: <>Especialista en Adopción y Gobernanza de IA · Pharma y Educación Superior</>,
     subline: (
       <>
-        Diseño y despliego agentes de Copilot Studio y automatizaciones de Power Platform en producción. Actualmente liderando la adopción de Copilot en IE University.
+        Diseño y despliego estrategias de adopción de IA y marcos de gobernanza para organizaciones que navegan la IA a escala empresarial. Actualmente en Norgine como Especialista en Adopción y Gobernanza de IA, trabajando en la intersección de política de IA responsable, despliegue de M365 Copilot y gestión del cambio en una industria regulada.
         <br /><br />
-        <strong>Abierto a roles de consultor Microsoft Copilot / Power Platform — Madrid, EU remoto o híbrido.</strong>
+        Los casos de estudio a continuación fueron construidos en producción en IE University — muestran cómo pienso el diseño de IA antes de escribir una sola línea de automatización: primero el riesgo, siempre con supervisión humana, resultado medible o no se lanza.
         <br /><br />
         <a href="https://linkedin.com/in/luiscp1992" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.6rem 1.4rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.12)', border: '1px solid rgba(56, 189, 248, 0.3)', color: '#38bdf8', fontWeight: 600, fontSize: '0.95rem', textDecoration: 'none', transition: 'all 0.2s ease' }}>Conectemos en LinkedIn →</a>
       </>
