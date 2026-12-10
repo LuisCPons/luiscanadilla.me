@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { routes } from "@/resources";
-import { ThemeToggle } from "./ThemeToggle";
 import { LangToggle } from "./LangToggle";
 import { useLang } from "./LangContext";
 
@@ -47,7 +46,6 @@ export const Header = () => {
 
           <div className="sw-nav-controls">
             <LangToggle />
-            <ThemeToggle />
           </div>
 
           <a

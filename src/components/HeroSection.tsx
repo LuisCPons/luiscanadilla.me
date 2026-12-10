@@ -10,11 +10,9 @@ const content = {
     primaryCta: "Connect on LinkedIn",
     secondaryCta: "About my role",
     roleLabel: "Current",
-    roleVal: "Norgine · Pharma",
+    roleVal: "Norgine · Pharma · Madrid",
     focusLabel: "Focus",
     focusVal: "AI Governance · Tool Assessment · Cross-Functional Alignment · M365 Copilot",
-    location: "Madrid, ES",
-    status: "AI Governance & Adoption",
   },
   es: {
     titleBefore: "Gobernanza y adopción de IA en la práctica",
@@ -22,11 +20,9 @@ const content = {
     primaryCta: "Conectar en LinkedIn",
     secondaryCta: "Sobre mi rol",
     roleLabel: "Actual",
-    roleVal: "Norgine · Pharma",
+    roleVal: "Norgine · Pharma · Madrid",
     focusLabel: "Foco",
     focusVal: "Gobernanza IA · Evaluación de Herramientas · Alineación Transversal · M365 Copilot",
-    location: "Madrid, ES",
-    status: "Gobernanza y Adopción IA",
   },
 };
 
@@ -78,13 +74,6 @@ export function HeroSection() {
             alt="Luis Cañadilla"
             className="sw-portrait-img"
           />
-        </div>
-        <div className="sw-portrait-caption">
-          <span className="sw-status-live">
-            <span className="sw-status-dot" aria-hidden="true" />
-            <span>{t.status}</span>
-          </span>
-          <span>{t.location}</span>
         </div>
       </div>
     </section>

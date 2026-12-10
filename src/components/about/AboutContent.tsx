@@ -5,7 +5,7 @@ import { useLang } from "@/components/LangContext";
 
 export const translations = {
   en: {
-    roleLine: "AI Adoption & Governance Specialist · Norgine",
+    roleLine: "AI Adoption & Governance Specialist · Norgine · Madrid",
     intro:
       "I work on enterprise AI governance and adoption in a regulated pharmaceutical environment: supporting governance frameworks, AI use-case and tool assessments, cross-functional stakeholder alignment, and Microsoft 365 Copilot enablement.",
     workTitle: "Experience",
@@ -79,7 +79,7 @@ export const translations = {
     languages: ["Spanish & Catalan — Native", "English — C2", "Italian — B1"],
   },
   es: {
-    roleLine: "Especialista en Adopción y Gobernanza de IA · Norgine",
+    roleLine: "Especialista en Adopción y Gobernanza de IA · Norgine · Madrid",
     intro:
       "Trabajo en gobernanza y adopción de IA empresarial en un entorno farmacéutico regulado: marcos de gobernanza, evaluación de herramientas y casos de uso con IA, alineación transversal entre áreas y capacitación en Microsoft 365 Copilot.",
     workTitle: "Experiencia",
@@ -193,17 +193,6 @@ export function AboutContent() {
           </div>
         </div>
       </section>
-
-      <div className="sw-about-meta-strip">
-        <div className="sw-about-meta-cell">
-          <span>{t.locVal}</span>
-        </div>
-        <div className="sw-about-meta-cell">
-          {t.languages.map((item) => (
-            <span key={item}>{item}</span>
-          ))}
-        </div>
-      </div>
 
       <section className="sw-about-row">
         <div className="sw-about-label-col">

@@ -26,8 +26,8 @@ const routes: RoutesConfig = {
 
 const display: DisplayConfig = {
   location: true,
-  time: true,
-  themeSwitcher: true,
+  time: false,
+  themeSwitcher: false,
 };
 
 // Enable password protection on selected routes
@@ -41,14 +41,12 @@ import { Bricolage_Grotesque, DM_Sans, IBM_Plex_Mono } from "next/font/google";
 const heading = Bricolage_Grotesque({
   variable: "--font-heading",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
   display: "swap",
 });
 
 const body = DM_Sans({
   variable: "--font-body",
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
   display: "swap",
 });
 

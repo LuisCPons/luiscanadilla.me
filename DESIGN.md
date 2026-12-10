@@ -91,7 +91,7 @@ Inspired by Dieter Rams technical documentation and Swiss pharmaceutical monogra
 **Key Characteristics:**
 - Exposed `1px` structural grid with sharp `2px` architectural corners and flat surfaces.
 - Expressive modern grotesque display (`Bricolage Grotesque`) paired with crisp `DM Sans` body and `IBM Plex Mono` for clinical indices, dates, and code.
-- Monochromatic chalk-and-carbon core accented solely by **Signal Vermilion** (`#C83219` light / `#F26349` dark), meeting WCAG AA across every surface.
+- Monochromatic chalk-and-carbon light monograph accented solely by **Signal Vermilion** (`#C83219`), meeting WCAG AA across every surface (no dark-mode toggle chrome).
 
 ## Colors
 

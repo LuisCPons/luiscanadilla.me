@@ -6,7 +6,7 @@
    ========================================================================== */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --sw-ease: cubic-bezier(0.22, 1, 0.36, 1);
   --sw-max: 1120px;
@@ -73,41 +73,6 @@
   accent-color: var(--sw-accent);
   caret-color: var(--sw-accent);
   scrollbar-color: var(--sw-scrollbar-thumb) var(--sw-scrollbar-track);
-}
-
-:root:has(> head > meta[name="color-scheme"][content="light"]),
-:root[data-theme="light"] {
-  color-scheme: light;
-}
-
-:root:has(> head > meta[name="color-scheme"][content="dark"]),
-:root[data-theme="dark"] {
-  color-scheme: dark;
-
-  --sw-bg: #0B0D0F;
-  --sw-surface: #0B0D0F;
-  --sw-surface-alt: #121619;
-  --sw-surface-hover: #181D21;
-  --sw-header-bg: rgba(11, 13, 15, 0.94);
-
-  --sw-ink: #F2F4F6;
-  --sw-ink-muted: #B3BCC4;
-  --sw-ink-subtle: #8B959E;
-
-  --sw-accent: #F26349;
-  --sw-accent-hover: #FF7D66;
-  --sw-accent-ink: #0B0D0F;
-  --sw-accent-soft: #2A1512;
-
-  --sw-rule: #242B31;
-  --sw-rule-strong: #F2F4F6;
-
-  --sw-code-bg: #07090A;
-  --sw-code-ink: #F2F4F6;
-  --sw-code-border: #242B31;
-
-  --sw-scrollbar-track: #121619;
-  --sw-scrollbar-thumb: #55606A;
 }
 
 @supports not (scrollbar-color: auto) {

@@ -59,7 +59,7 @@ export default async function RootLayout({
       )}
     >
       <head>
-        <meta name="color-scheme" content="light dark" />
+        <meta name="color-scheme" content="light" />
         <script
           id="theme-init"
           dangerouslySetInnerHTML={{
@@ -84,14 +84,8 @@ export default async function RootLayout({
                     root.setAttribute('data-' + key, value);
                   });
 
-                  const savedTheme = localStorage.getItem('data-theme');
-                  const resolvedTheme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : 'light';
-                  root.setAttribute('data-theme', resolvedTheme);
-
-                  const metaScheme = document.querySelector('meta[name="color-scheme"]');
-                  if (metaScheme) {
-                    metaScheme.setAttribute('content', resolvedTheme);
-                  }
+                  root.setAttribute('data-theme', 'light');
+                  localStorage.removeItem('data-theme');
                 } catch (e) {
                   document.documentElement.setAttribute('data-theme', 'light');
                 }
