@@ -20,6 +20,7 @@ import { formatDate } from "@/utils/formatDate";
 import { ScrollToHash, CustomMDX } from "@/components";
 import { Metadata } from "next";
 import { Projects } from "@/components/work/Projects";
+import { ArchiveBackLink, RelatedArchiveHeading } from "@/components/work/ArchiveLabels";
 
 export async function generateStaticParams(): Promise<{ slug: string }[]> {
   const posts = getPosts(["src", "app", "work", "projects"]);
@@ -98,11 +99,7 @@ export default async function Project({
             {post.metadata.title}
           </Heading>
           <Row gap="12" vertical="center" wrap horizontal="center">
-            <SmartLink href="/work">
-              <Text variant="label-strong-s" style={{ color: "var(--sw-accent)" }}>
-                ← Projects
-              </Text>
-            </SmartLink>
+            <ArchiveBackLink />
             <Text variant="body-default-xs" style={{ color: "var(--sw-rule)" }} aria-hidden="true">
               /
             </Text>
@@ -137,9 +134,7 @@ export default async function Project({
         </article>
       </Column>
 
-      <div className="sw-section-band" style={{ borderTop: "1px solid var(--sw-rule)" }}>
-        <h2 className="sw-section-title">Related case studies</h2>
-      </div>
+      <RelatedArchiveHeading />
       <Projects exclude={[post.slug]} range={[1, 2]} />
       <ScrollToHash />
     </main>

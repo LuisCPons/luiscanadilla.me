@@ -11,8 +11,6 @@ const content = {
     secondaryCta: "About my role",
     roleLabel: "Current",
     roleVal: "Norgine · Pharma · Madrid",
-    focusLabel: "Focus",
-    focusVal: "AI Governance · Tool Assessment · Cross-Functional Alignment · M365 Copilot",
   },
   es: {
     titleBefore: "Gobernanza y adopción de IA en la práctica",
@@ -21,8 +19,6 @@ const content = {
     secondaryCta: "Sobre mi rol",
     roleLabel: "Actual",
     roleVal: "Norgine · Pharma · Madrid",
-    focusLabel: "Foco",
-    focusVal: "Gobernanza IA · Evaluación de Herramientas · Alineación Transversal · M365 Copilot",
   },
 };
 
@@ -60,9 +56,6 @@ export function HeroSection() {
         <div className="sw-hero-meta-bar">
           <span>
             {t.roleLabel}: <strong>{t.roleVal}</strong>
-          </span>
-          <span>
-            {t.focusLabel}: <strong>{t.focusVal}</strong>
           </span>
         </div>
       </div>

@@ -1,53 +1,38 @@
-# Luis Cañadilla — Portfolio Website
+# Luis Cañadilla — Personal Website
 
-Welcome to the repository for my personal portfolio website, where I showcase my work as an Operations & Data Specialist, AI Champion, and Power Platform & Microsoft Copilot Specialist.
+Personal website and technical archive for **Luis Cañadilla**, AI Adoption & Governance Specialist at Norgine.
 
-**[🌐 Visit the live site: luiscanadilla.me](https://luiscanadilla.me)**
+**[Visit the live site: luiscanadilla.me](https://www.luiscanadilla.me)**
 
 ## Overview
 
-This portfolio serves as a central hub for my professional identity, detailing:
-- **Case Studies**: In-depth looks at AI solutions I've implemented, including architecture diagrams, business impact metrics, and technical deep dives.
-- **Projects**: Power Automate flows, Copilot Studio agents, and data integration solutions.
-- **About Me**: My background, education, certifications, and approach to leading AI adoption.
-- **Bilingual Support**: Full English/Spanish localization to reach a broader audience.
+- **Home**: Executive overview of enterprise AI governance, cross-functional alignment, and Microsoft 365 Copilot adoption practice.
+- **About**: Concise professional background across regulated pharma and higher education, completed certifications, and education.
+- **Archive (`/work`)**: Earlier hands-on production builds from IE University (2023–2026) and exploratory LLM work.
+- **Bilingual (`EN | ES`)**: Full English and Spanish localization.
 
-## Tech Stack
+## Design System & Tech Stack
 
-This website is built with modern web technologies focusing on performance, accessibility, and a premium design aesthetic:
+Built with a **Swiss Clinical Grid** visual system documented in [DESIGN.md](./DESIGN.md) and [PRODUCT.md](./PRODUCT.md).
 
-- **Framework**: [Next.js 16](https://nextjs.org/) with App Router and Turbopack
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router, Turbopack)
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling & UI**: [Once UI](https://once-ui.com/) Design System and pure CSS for custom responsive layouts
-- **Localization**: Custom i18n implementation
+- **Typography**: Bricolage Grotesque, DM Sans, IBM Plex Mono
+- **Primitives**: [Once UI](https://once-ui.com/) + custom Swiss architectural CSS
 - **Deployment**: [Vercel](https://vercel.com)
 
 ## Local Development
 
-To run this project locally:
+```bash
+git clone https://github.com/LuisCPons/luiscanadilla.me.git
+cd luiscanadilla.me
+npm install
+npm run dev
+```
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/LuisCPons/luiscanadilla.me.git
-   cd luiscanadilla.me
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Run the development server**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser**
-   Navigate to [http://localhost:3000](http://localhost:3000)
+Open [http://localhost:3000](http://localhost:3000).
 
 ## Contact
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/luis-canadilla/) or check out my other repositories on [GitHub](https://github.com/LuisCPons).
-
----
-*Built with Next.js and Once UI.*
+- [LinkedIn](https://linkedin.com/in/luiscp1992)
+- [GitHub](https://github.com/LuisCPons)

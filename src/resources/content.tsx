@@ -105,13 +105,13 @@ const about: About = {
         role: "AI Adoption & Governance Specialist",
         achievements: [
           <>
-            <strong>AI Governance:</strong> Designing and implementing AI governance frameworks for enterprise-wide AI adoption in a regulated pharmaceutical environment, ensuring alignment with the EU AI Act and internal risk management policies.
+            <strong>AI Governance &amp; Discovery:</strong> Supporting the enterprise AI governance framework by identifying, registering, and assessing AI use cases and third-party tools embedding AI.
           </>,
           <>
-            <strong>Adoption Strategy:</strong> Leading change management and enablement programmes for Microsoft 365 Copilot and AI tools across business units, from stakeholder alignment to hands-on training and adoption measurement.
+            <strong>Cross-Functional Alignment:</strong> Contributing to structured technical and governance evaluations alongside Legal, Finance, Pharma, and IT stakeholders.
           </>,
           <>
-            <strong>Responsible AI:</strong> Operationalising responsible AI principles — human-in-the-loop design, risk classification, and auditability — into practical deployment workflows that balance innovation with compliance in a pharma context.
+            <strong>Adoption &amp; Enablement:</strong> Facilitating AI Ambassador workshops and supporting enterprise Microsoft 365 Copilot adoption programmes.
           </>,
         ],
         images: [],
@@ -119,16 +119,16 @@ const about: About = {
       {
         company: "IE University",
         timeframe: "2023 – 2026",
-        role: "Operations & Data Specialist — Student Services",
+        role: "Operations & Data Specialist · AI Champion",
         achievements: [
           <>
-            <strong>AI Adoption:</strong> Internal AI Champion for the department. Defined and rolled out Microsoft Copilot and ChatGPT adoption patterns — templates, summarisation workflows, data QA routines — and delivered hands-on enablement sessions to ~40 advisors.
+            <strong>AI Adoption:</strong> Shipped Copilot Studio agents and enabled ~40 advisors on M365 Copilot and ChatGPT.
           </>,
           <>
-            <strong>Process Automation:</strong> Owned a Microsoft Dynamics 365 case pipeline of 800+ annual requests. Built Power Automate cloud flows for SLA-threshold alerts, KPI digests, and recurring tasks, achieving a ~20% reduction in SLA breach rate.
+            <strong>Automation:</strong> Managed an 800+ case Dynamics 365 pipeline; cut SLA breaches ~20% via Power Automate.
           </>,
           <>
-            <strong>Data & Reporting:</strong> Developed Power BI dashboards (DAX, Power Query) viewed weekly by the leadership team to track operational KPIs, response times, and service quality.
+            <strong>Reporting:</strong> Built weekly leadership Power BI dashboards (DAX, Power Query).
           </>,
         ],
         images: [],
@@ -141,11 +141,11 @@ const about: About = {
     institutions: [
       {
         name: "IE University Executive Education",
-        description: <>Generative AI: Unlocking Enterprise Value.<br/>In progress 2026 — Full Scholarship Awarded.</>,
+        description: <>Generative AI: Unlocking Enterprise Value (2026 · Full Scholarship).</>,
       },
       {
         name: "Founderz",
-        description: <>Master in AI & Innovation (online, 2026).</>,
+        description: <>Master in AI &amp; Innovation (2026).</>,
       },
       {
         name: "Universidad Complutense de Madrid & Universidad de Alcalá",
@@ -156,8 +156,8 @@ const about: About = {
         description: <>B.A., English Studies (2017–2021).</>,
       },
       {
-        name: "Universidad Politécnica de Madrid & Universidad de Castilla-La Mancha",
-        description: <>Computer Engineering — coursework in algorithms, data structures, OOP; transitioned to humanities.</>,
+        name: "UPM & Universidad de Castilla-La Mancha",
+        description: <>Computer Engineering coursework (algorithms, data structures, OOP).</>,
       },
     ],
   },
@@ -168,10 +168,8 @@ const about: About = {
       {
         title: "COMPLETED",
         items: [
-          <>Generative AI: Unlocking Enterprise Value — IE University Executive Education (Full Scholarship)</>,
-          <>Master in AI & Innovation — Founderz (2026)</>,
           <>Generative AI Fundamentals — Universidad de los Andes</>,
-          <>IE Staff Self-Leadership Program (Feb–Mar 2026)</>,
+          <>IE Staff Self-Leadership Program (2026)</>,
         ],
       },
     ],

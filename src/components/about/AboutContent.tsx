@@ -45,8 +45,6 @@ export const translations = {
     ],
     certTitle: "Certifications",
     certifications: [
-      "Generative AI: Unlocking Enterprise Value — IE Executive Education (Full Scholarship)",
-      "Master in AI & Innovation — Founderz (2026)",
       "Generative AI Fundamentals — Universidad de los Andes",
       "IE Staff Self-Leadership Program (2026)",
     ],
@@ -119,8 +117,6 @@ export const translations = {
     ],
     certTitle: "Certificaciones",
     certifications: [
-      "Generative AI: Unlocking Enterprise Value — IE Executive Education (Beca completa)",
-      "Máster en IA e Innovación — Founderz (2026)",
       "Fundamentos de IA Generativa — Universidad de los Andes",
       "IE Staff Self-Leadership Program (2026)",
     ],
