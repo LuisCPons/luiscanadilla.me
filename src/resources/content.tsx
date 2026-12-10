@@ -65,7 +65,7 @@ const home: Home = {
       <br /><br />
       The case studies below were built in production at IE University — they show how I think about AI design before I write a single line of automation: risk first, human-in-the-loop always, measurable outcome or don't ship.
       <br /><br />
-      <a href="https://linkedin.com/in/luiscp1992" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.6rem 1.4rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.12)', border: '1px solid rgba(56, 189, 248, 0.3)', color: '#38bdf8', fontWeight: 600, fontSize: '0.95rem', textDecoration: 'none', transition: 'all 0.2s ease' }}>Connect on LinkedIn →</a>
+      <a href="https://linkedin.com/in/luiscp1992" target="_blank" rel="noopener noreferrer" className="ed-btn-primary">Connect on LinkedIn →</a>
     </>
   ),
 };
@@ -91,11 +91,7 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        AI Adoption &amp; Governance Specialist at Norgine, working at the intersection of responsible AI policy, enterprise M365 Copilot deployment, and organisational change management in a regulated pharma environment.
-        <br /><br />
-        Before Norgine, I was Operations &amp; Data Specialist at IE University, where I served as the department's internal AI Champion: shipped a Copilot Studio agent to production, built Power Automate flows for SLA monitoring and KPI digests, and enabled ~40 advisors on Microsoft Copilot and ChatGPT. Completed a Master in AI &amp; Innovation (Founderz, 2026) and IE Executive Education's Generative AI programme (full scholarship).
-        <br /><br />
-        <strong>Working philosophy:</strong> Discover real user pain first. Prototype fast. Measure adoption, not just deployment. Every AI system I've shipped has a human-approval gate before any consequential external action — not as an afterthought, but as the primary design constraint.
+        I work at the intersection of responsible AI policy, Microsoft 365 Copilot rollout, and change management in a regulated pharmaceutical environment.
       </>
     ),
   },
@@ -172,18 +168,10 @@ const about: About = {
       {
         title: "COMPLETED",
         items: [
-          <>Generative AI Fundamentals — Universidad de los Andes</>,
-          <>IE Staff Self-Leadership Program (Feb–Mar 2026)</>,
           <>Generative AI: Unlocking Enterprise Value — IE University Executive Education (Full Scholarship)</>,
           <>Master in AI & Innovation — Founderz (2026)</>,
-        ],
-      },
-      {
-        title: "IN PROGRESS",
-        items: [
-          <>Microsoft Applied Skills — AB-900 (Configure administration for Microsoft 365 Copilot and Copilot agents)</>,
-          <>Microsoft Certified — AB-620: AI Agent Builder Associate</>,
-          <>Microsoft Certified — AB-410: Intelligent Applications Builder Associate</>,
+          <>Generative AI Fundamentals — Universidad de los Andes</>,
+          <>IE Staff Self-Leadership Program (Feb–Mar 2026)</>,
         ],
       },
     ],
@@ -204,9 +192,9 @@ const blog: Blog = {
 
 const work: Work = {
   path: "/work",
-  label: "Projects",
-  title: `Projects – ${person.name}`,
-  description: `Case studies and implementations by ${person.name}`,
+  label: "Archive",
+  title: `Earlier Hands-On Work – ${person.name}`,
+  description: `Prior production automations and Copilot workflows by ${person.name}`,
 };
 
 const gallery: Gallery = {

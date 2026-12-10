@@ -1,16 +1,15 @@
 import { getPosts } from "@/utils/utils";
-import { Column } from "@once-ui-system/core";
 import { ProjectCard } from "@/components";
 
 interface ProjectsProps {
   range?: [number, number?];
   exclude?: string[];
+  headingLevel?: "h2" | "h3";
 }
 
-export function Projects({ range, exclude }: ProjectsProps) {
+export function Projects({ range, exclude, headingLevel = "h3" }: ProjectsProps) {
   let allProjects = getPosts(["src", "app", "work", "projects"]);
 
-  // Exclude by slug (exact match)
   if (exclude && exclude.length > 0) {
     allProjects = allProjects.filter((post) => !exclude.includes(post.slug));
   }
@@ -24,7 +23,7 @@ export function Projects({ range, exclude }: ProjectsProps) {
     : sortedProjects;
 
   return (
-    <Column fillWidth gap="xl" marginBottom="40" paddingX="l">
+    <div className="sw-projects-grid">
       {displayedProjects.map((post, index) => (
         <ProjectCard
           priority={index < 2}
@@ -39,8 +38,9 @@ export function Projects({ range, exclude }: ProjectsProps) {
           tags={post.metadata.tags}
           metric={post.metadata.metric}
           category={post.metadata.category}
+          headingLevel={headingLevel}
         />
       ))}
-    </Column>
+    </div>
   );
 }

@@ -74,62 +74,74 @@ export default async function Project({
     })) || [];
 
   return (
-    <Column as="section" maxWidth="l" horizontal="center" gap="l">
-      <Schema
-        as="blogPosting"
-        baseURL={baseURL}
-        path={`${work.path}/${post.slug}`}
-        title={post.metadata.title}
-        description={post.metadata.summary}
-        datePublished={post.metadata.publishedAt}
-        dateModified={post.metadata.publishedAt}
-        image={
-          post.metadata.image || `/api/og/generate?title=${encodeURIComponent(post.metadata.title)}`
-        }
-        author={{
-          name: person.name,
-          url: `${baseURL}${about.path}`,
-          image: `${baseURL}${person.avatar}`,
-        }}
-      />
-      <Column maxWidth="m" gap="16" horizontal="center" align="center">
-        <SmartLink href="/work">
-          <Text variant="label-strong-m">Projects</Text>
-        </SmartLink>
-        <Text variant="body-default-xs" onBackground="neutral-weak" marginBottom="12">
-          {post.metadata.publishedAt && formatDate(post.metadata.publishedAt)}
-        </Text>
-        <Heading variant="display-strong-m">{post.metadata.title}</Heading>
-      </Column>
-      <Row marginBottom="32" horizontal="center">
-        <Row gap="16" vertical="center">
-          {post.metadata.team && <AvatarGroup reverse avatars={avatars} size="s" />}
-          <Text variant="label-default-m" onBackground="brand-weak">
-            {post.metadata.team?.map((member, idx) => (
-              <span key={idx}>
-                {idx > 0 && (
-                  <Text as="span" onBackground="neutral-weak">
-                    ,{" "}
-                  </Text>
-                )}
-                <SmartLink href={member.linkedIn}>{member.name}</SmartLink>
-              </span>
-            ))}
-          </Text>
+    <main className="sw-frame">
+      <Column as="section" fillWidth horizontal="center" gap="l" paddingY="xl" paddingX="l">
+        <Schema
+          as="blogPosting"
+          baseURL={baseURL}
+          path={`${work.path}/${post.slug}`}
+          title={post.metadata.title}
+          description={post.metadata.summary}
+          datePublished={post.metadata.publishedAt}
+          dateModified={post.metadata.publishedAt}
+          image={
+            post.metadata.image || `/api/og/generate?title=${encodeURIComponent(post.metadata.title)}`
+          }
+          author={{
+            name: person.name,
+            url: `${baseURL}${about.path}`,
+            image: `${baseURL}${person.avatar}`,
+          }}
+        />
+        <Column maxWidth="m" gap="16" horizontal="center" align="center" style={{ maxWidth: "60ch" }}>
+          <Heading as="h1" variant="display-strong-m" style={{ textWrap: "balance" }}>
+            {post.metadata.title}
+          </Heading>
+          <Row gap="12" vertical="center" wrap horizontal="center">
+            <SmartLink href="/work">
+              <Text variant="label-strong-s" style={{ color: "var(--sw-accent)" }}>
+                ← Projects
+              </Text>
+            </SmartLink>
+            <Text variant="body-default-xs" style={{ color: "var(--sw-rule)" }} aria-hidden="true">
+              /
+            </Text>
+            <Text
+              variant="label-default-s"
+              style={{ color: "var(--sw-ink-subtle)", fontVariantNumeric: "tabular-nums" }}
+            >
+              {post.metadata.publishedAt && formatDate(post.metadata.publishedAt)}
+            </Text>
+          </Row>
+        </Column>
+        <Row marginBottom="16" horizontal="center">
+          <Row gap="16" vertical="center">
+            {post.metadata.team && <AvatarGroup reverse avatars={avatars} size="s" />}
+            <Text variant="label-default-m" style={{ color: "var(--sw-ink-muted)" }}>
+              {post.metadata.team?.map((member, idx) => (
+                <span key={idx}>
+                  {idx > 0 && (
+                    <Text as="span" onBackground="neutral-weak">
+                      ,{" "}
+                    </Text>
+                  )}
+                  <SmartLink href={member.linkedIn}>{member.name}</SmartLink>
+                </span>
+              ))}
+            </Text>
+          </Row>
         </Row>
-      </Row>
 
-      <Column style={{ margin: "auto" }} as="article" maxWidth="m">
-        <CustomMDX source={post.content} />
+        <article className="ed-article-shell">
+          <CustomMDX source={post.content} />
+        </article>
       </Column>
-      <Column fillWidth gap="40" horizontal="center" marginTop="40">
-        <Line maxWidth="40" />
-        <Heading as="h2" variant="heading-strong-xl" marginBottom="24">
-          Related projects
-        </Heading>
-        <Projects exclude={[post.slug]} range={[2]} />
-      </Column>
+
+      <div className="sw-section-band" style={{ borderTop: "1px solid var(--sw-rule)" }}>
+        <h2 className="sw-section-title">Related case studies</h2>
+      </div>
+      <Projects exclude={[post.slug]} range={[1, 2]} />
       <ScrollToHash />
-    </Column>
+    </main>
   );
 }

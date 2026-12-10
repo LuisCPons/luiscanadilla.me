@@ -1,10 +1,5 @@
-import {
-  Column,
-  Meta,
-  Schema,
-} from "@once-ui-system/core";
+import { Meta, Schema } from "@once-ui-system/core";
 import { baseURL, about, person } from "@/resources";
-import TableOfContents from "@/components/about/TableOfContents";
 import { AboutContent } from "@/components/about/AboutContent";
 
 export async function generateMetadata() {
@@ -19,7 +14,7 @@ export async function generateMetadata() {
 
 export default function About() {
   return (
-    <Column maxWidth="l">
+    <main className="sw-frame">
       <Schema
         as="webPage"
         baseURL={baseURL}
@@ -33,19 +28,7 @@ export default function About() {
           image: `${baseURL}${person.avatar}`,
         }}
       />
-      {about.tableOfContent.display && (
-        <Column
-          left="0"
-          style={{ top: "50%", transform: "translateY(-50%)" }}
-          position="fixed"
-          paddingLeft="24"
-          gap="32"
-          s={{ hide: true }}
-        >
-          <TableOfContents about={about} />
-        </Column>
-      )}
       <AboutContent />
-    </Column>
+    </main>
   );
 }

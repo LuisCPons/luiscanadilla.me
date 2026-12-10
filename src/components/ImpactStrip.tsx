@@ -4,64 +4,37 @@ import { useLang } from "./LangContext";
 
 const metrics = {
   en: [
-    { number: "834", label: "visa documents automated in a single intake" },
-    { number: "~90%", label: "reduction in manual case review time" },
-    { number: "6", label: "team members using AI agents daily" },
-    { number: "~60%", label: "faster document generation per student" },
+    { idx: "01", number: "834", label: "Visa docs automated in one intake" },
+    { idx: "02", number: "~90%", label: "Less manual case review time" },
+    { idx: "03", number: "6", label: "Team members using AI agents daily" },
+    { idx: "04", number: "~60%", label: "Faster document prep per student" },
   ],
   es: [
-    { number: "834", label: "documentos de visado automatizados en un solo intake" },
-    { number: "~90%", label: "reducción en tiempo de revisión manual de casos" },
-    { number: "6", label: "miembros del equipo usando agentes IA a diario" },
-    { number: "~60%", label: "más rápido en generación de documentos por estudiante" },
+    { idx: "01", number: "834", label: "Visados automatizados en un intake" },
+    { idx: "02", number: "~90%", label: "Menos revisión manual de casos" },
+    { idx: "03", number: "6", label: "Personas operando agentes a diario" },
+    { idx: "04", number: "~60%", label: "Más rápido por estudiante" },
   ],
 };
 
 export function ImpactStrip() {
   const { lang } = useLang();
-  const m = metrics[lang];
+  const items = metrics[lang];
 
   return (
-    <>
-      <style>{`
-        .impact-grid {
-          display: grid;
-          grid-template-columns: repeat(4, 1fr);
-          gap: 2rem;
-          width: 100%;
-          max-width: 900px;
-          margin: 0 auto;
-          padding: 0 1rem;
-        }
-        @media (max-width: 640px) {
-          .impact-grid {
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.5rem;
-          }
-        }
-      `}</style>
-      <div className="impact-grid">
-        {m.map((item) => (
-          <div key={item.label} style={{ textAlign: 'center' }}>
-            <div style={{
-              fontSize: '2rem',
-              fontWeight: 800,
-              color: '#38bdf8',
-              lineHeight: 1.2,
-            }}>
-              {item.number}
-            </div>
-            <div style={{
-              fontSize: '0.8rem',
-              color: 'rgba(128, 128, 128, 0.85)',
-              marginTop: '0.35rem',
-              lineHeight: 1.4,
-            }}>
-              {item.label}
-            </div>
+    <section
+      className="sw-metrics-grid"
+      aria-label={lang === "en" ? "IE University production metrics" : "Métricas en producción en IE University"}
+    >
+      {items.map((item) => (
+        <div key={item.idx} className="sw-metric-cell">
+          <div className="sw-metric-top">
+            <span className="sw-metric-num">{item.number}</span>
+            <span className="sw-metric-idx">{item.idx}</span>
           </div>
-        ))}
-      </div>
-    </>
+          <span className="sw-metric-label">{item.label}</span>
+        </div>
+      ))}
+    </section>
   );
 }

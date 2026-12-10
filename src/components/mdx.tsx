@@ -114,11 +114,15 @@ function createHeading(as: "h1" | "h2" | "h3" | "h4" | "h5" | "h6") {
 function createParagraph({ children }: TextProps) {
   return (
     <Text
-      style={{ lineHeight: "175%" }}
+      style={{
+        lineHeight: 1.7,
+        maxWidth: "54ch",
+        textWrap: "pretty",
+        color: "var(--sw-ink-muted)",
+      }}
       variant="body-default-m"
-      onBackground="neutral-medium"
       marginTop="8"
-      marginBottom="12"
+      marginBottom="16"
     >
       {children}
     </Text>
@@ -164,7 +168,16 @@ function createList(as: "ul" | "ol") {
 
 function createListItem({ children }: { children: ReactNode }) {
   return (
-    <ListItem marginTop="4" marginBottom="8" style={{ lineHeight: "175%" }}>
+    <ListItem
+      marginTop="4"
+      marginBottom="8"
+      style={{
+        lineHeight: 1.68,
+        maxWidth: "54ch",
+        textWrap: "pretty",
+        color: "var(--sw-ink-muted)",
+      }}
+    >
       {children}
     </ListItem>
   );

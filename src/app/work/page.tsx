@@ -1,4 +1,4 @@
-import { Column, Heading, Meta, Schema } from "@once-ui-system/core";
+import { Meta, Schema } from "@once-ui-system/core";
 import { baseURL, about, person, work } from "@/resources";
 import { Projects } from "@/components/work/Projects";
 import { WorkPageTitle } from "@/components/WorkPageTitle";
@@ -15,7 +15,7 @@ export async function generateMetadata() {
 
 export default function Work() {
   return (
-    <Column maxWidth="l" paddingTop="24">
+    <main className="sw-frame">
       <Schema
         as="webPage"
         baseURL={baseURL}
@@ -30,7 +30,7 @@ export default function Work() {
         }}
       />
       <WorkPageTitle />
-      <Projects />
-    </Column>
+      <Projects headingLevel="h2" />
+    </main>
   );
 }

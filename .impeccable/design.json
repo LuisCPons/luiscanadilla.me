@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-25T10:18:00.000Z",
+  "title": "Design System: Luis Cañadilla — Swiss Clinical Grid",
+  "extensions": {
+    "colorMeta": {
+      "signal-vermilion": {
+        "role": "primary",
+        "displayName": "Signal Vermilion",
+        "canonical": "#C83219",
+        "tonalRamp": ["#4A1108", "#751B0D", "#A32612", "#C83219", "#E5533A", "#F26349", "#F8A899", "#FCECE9"]
+      },
+      "chalk-white": {
+        "role": "neutral",
+        "displayName": "Swiss Chalk",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#0E1113", "#242B31", "#424A50", "#59626A", "#8B959E", "#D8DDE2", "#F5F6F7", "#FFFFFF"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Swiss Display", "purpose": "Hero statement and page titles." },
+      "body": { "displayName": "Clinical Body", "purpose": "Brief copy and case study prose." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-swiss", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Restrained tonal hover and directional arrow shift." }
+    ],
+    "breakpoints": [
+      { "name": "s", "value": "720px" },
+      { "name": "m", "value": "820px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Architectural Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Sharp flat carbon button transitioning to Signal Vermilion on hover.",
+      "html": "<a class=\"ds-sw-btn\" href=\"#\">Connect on LinkedIn ↗</a>",
+      "css": ".ds-sw-btn { display: inline-flex; padding: 12px 22px; border-radius: 2px; background: #0E1113; color: #FFFFFF; border: 1px solid #0E1113; font-family: 'DM Sans', sans-serif; font-weight: 500; text-decoration: none; transition: background-color 160ms ease, border-color 160ms ease; } .ds-sw-btn:hover { background: #C83219; border-color: #C83219; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Swiss Clinical Grid",
+    "overview": "Inspired by Dieter Rams technical documentation and Swiss pharmaceutical monographs, the entire interface is organized inside an exposed 1px architectural grid (1120px max-width). Adjacent sections share razor-thin borders with zero shadows, zero floating cards, and zero highlighter decoration.",
+    "keyCharacteristics": [
+      "Exposed 1px structural grid with sharp 2px architectural corners and flat surfaces.",
+      "Expressive modern grotesque display (Bricolage Grotesque) paired with crisp DM Sans body and IBM Plex Mono for clinical indices, dates, and code.",
+      "Monochromatic chalk-and-carbon core accented solely by Signal Vermilion (#C83219 light / #F26349 dark), meeting WCAG AA across every surface."
+    ],
+    "rules": [],
+    "dos": [
+      "Do preserve shared 1px grid boundaries and flat hover tonal shifts.",
+      "Do keep copy concise and scannable across Home, Work, and About."
+    ],
+    "donts": [
+      "Don't add drop shadows, floating pill navbars, highlighter marks, or cartoon borders.",
+      "Don't place uppercase eyebrow kickers above headings."
+    ]
+  }
+}

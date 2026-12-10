@@ -4,7 +4,7 @@ publishedAt: "2026-05-15"
 category: "REGULATED PROCESS AUTOMATION · AI GOVERNANCE"
 images:
   - "/images/visa-set-builder/agent-overview.png"
-summary: "A Copilot Studio agent that generates complete visa application document sets in under 4 minutes. Built for a legally consequential process governed by Spanish immigration law — with strict data handling, GDPR-compliant file routing, and mandatory human review before any document leaves the organisation."
+summary: "Copilot Studio + AI Builder agent generating GDPR-compliant visa document packages in under 4 minutes with human sign-off."
 tags:
   - "Copilot Studio"
   - "AI Builder"
@@ -62,8 +62,8 @@ graph TD
     F -->|Conditional branching| G[Generated Document Set]
     G -->|Saved to| H[(SharePoint: Student Folder)]
     C -->|Confirmation + link| A
-    style B fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#fff
-    style C fill:#0f172a,stroke:#facc15,stroke-width:2px,color:#fff
+    style B fill:#151C1B,stroke:#4FD1C0,stroke-width:2px,color:#F0EDE6
+    style C fill:#0F5C53,stroke:#0A433D,stroke-width:2px,color:#F7F5F0
 ```
 
 The architecture is deliberately constrained to the Microsoft 365 stack — no external APIs, no custom code, no Azure Functions. Every component is something the team can maintain without a developer:

@@ -16,33 +16,28 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ about }) => {
 
   const structure = [
     {
-      title: t.intro.title,
+      title: lang === "en" ? "About" : "Sobre mí",
       display: about.intro.display,
       items: [],
     },
     {
-      title: t.work.title,
+      title: t.workTitle,
       display: about.work.display,
-      items: t.work.experiences.map((experience: any) => experience.company),
+      items: t.experiences.map((experience) => experience.company),
     },
     ...(about.certifications?.display
       ? [
           {
-            title: t.certifications.title,
+            title: t.certTitle,
             display: about.certifications.display,
-            items: t.certifications.groups.map((group: any) => group.title),
+            items: [],
           },
         ]
       : []),
     {
-      title: t.studies.title,
+      title: t.eduTitle,
       display: about.studies.display,
-      items: t.studies.institutions.map((institution: any) => institution.name),
-    },
-    {
-      title: about.technical.title,
-      display: about.technical.display,
-      items: about.technical.skills.map((skill: any) => skill.title),
+      items: t.education.map((institution) => institution.name),
     },
   ];
   const scrollTo = (id: string, offset: number) => {
